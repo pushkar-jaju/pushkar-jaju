@@ -12,7 +12,7 @@ I'm a second-year MCA student at VESIT, Mumbai, building full-stack web applicat
 
 ## Featured Projects
 
-### Eventure — AI Event Planning Platform
+### [Eventure](https://github.com/pushkar-jaju/Eventure) — AI Event Planning Platform
 An AI-powered event planning application that turns natural-language prompts into structured event plans, including timelines, budgets, tasks, and vendor details.
 
 **Tech:** Next.js, TypeScript, Prisma, Neon PostgreSQL, Auth.js, Gemini
